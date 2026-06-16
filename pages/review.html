@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Review & Confirm | RS Tech Solutions</title>
+
+<link rel="stylesheet" href="../style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<img src="../images/rs logo.png" alt="RS Tech Solutions Logo">
+
+<h1>Review Your Project Request</h1>
+
+<p>
+
+Please review your information before final submission.
+
+</p>
+
+        <div class="progress-bar">
+
+        <div class="completed">
+        1. Enquiry
+        </div>
+
+        <div class="completed">
+        2. Packages
+        </div>
+
+        <div class="active">
+        3. Review & Submition
+        </div>
+
+        </div>
+
+
+</header>
+
+
+<div class="review-container">
+
+<div class="review-card">
+
+<h2>👤 Client Information</h2>
+
+<div id="clientInfo"></div>
+
+</div>
+
+
+<div class="review-card">
+
+<h2>📋 Project Information</h2>
+
+<div id="projectInfo"></div>
+
+</div>
+
+
+<div class="review-card">
+
+<h2>🛒 Selected Services</h2>
+
+<div id="serviceInfo"></div>
+
+</div>
+
+
+<div class="review-buttons">
+
+<button onclick="goBack()">
+
+⬅ Back To Packages
+
+</button>
+
+<button onclick="finalSubmit()">
+
+✅ Submit Project Request
+
+</button>
+
+</div>
+
+</div>
+
+
+<script>
+
+const clientData = JSON.parse(
+
+localStorage.getItem("clientEnquiry")
+
+);
+
+const selectedServices = JSON.parse(
+
+localStorage.getItem("selectedServices")
+
+);
+
+
+document.getElementById("clientInfo").innerHTML=`
+
+<p><strong>Full Name:</strong> ${clientData.fullname || "-"}</p>
+
+<p><strong>Company:</strong> ${clientData.company || "-"}</p>
+
+<p><strong>Designation:</strong> ${clientData.designation || "-"}</p>
+
+<p><strong>Email:</strong> ${clientData.email || "-"}</p>
+
+<p><strong>Phone:</strong> ${clientData.phone || "-"}</p>
+
+<p><strong>Alternate Phone:</strong> ${clientData.altphone || "-"}</p>
+
+<p><strong>Business Address:</strong> ${clientData.address || "-"}</p>
+
+<p><strong>Website:</strong> ${clientData.website || "-"}</p>
+
+<p><strong>Social Media:</strong> ${clientData.social || "-"}</p>
+
+`;
+
+
+document.getElementById("projectInfo").innerHTML=`
+
+<p><strong>Project Description:</strong></p>
+
+<p>${clientData.project || "-"}</p>
+
+<br>
+
+<p><strong>Project Urgency:</strong>
+
+${clientData.urgency || "-"}
+
+</p>
+
+<p><strong>Additional Notes:</strong></p>
+
+<p>${clientData.notes || "-"}</p>
+
+`;
+
+
+if(selectedServices){
+
+let serviceHTML="<ul>";
+
+
+selectedServices.forEach(
+
+(service)=>{
+
+serviceHTML +=
+
+`<li>${service}</li>`;
+
+}
+
+);
+
+
+serviceHTML+="</ul>";
+
+
+document.getElementById(
+
+"serviceInfo"
+
+).innerHTML=serviceHTML;
+
+}
+
+
+function goBack(){
+
+window.location.href=
+
+"packages.html";
+
+}
+
+function finalSubmit(){
+
+localStorage.setItem(
+
+"projectSubmitted",
+
+"true"
+
+);
+
+window.location.href=
+
+"thankyou.html";
+
+}
+
+</script>
+
+</body>
+
+</html>

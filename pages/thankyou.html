@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Thank You | RS Tech Solutions</title>
+
+    <link rel="stylesheet"
+          href="../style.css">
+
+</head>
+
+<body>
+
+    <!-- ======================
+         HEADER
+    ======================= -->
+
+    <header>
+
+        <img src="../images/rs logo.png"
+             alt="RS Tech Solutions Logo"
+             class="thankyou-logo">
+
+        <h1>🎉 Project Request Received</h1>
+
+        <p>
+
+            Thank you for choosing RS Tech Solutions.
+
+        </p>
+
+        <div class="progress-bar">
+
+        <div class="completed">
+        1. Enquiry
+        </div>
+
+        <div class="completed">
+        2. Packages
+        </div>
+
+        <div class="completed">
+        3. Review & Submition
+        </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ======================
+         THANK YOU CONTAINER
+    ======================= -->
+
+    <div class="container">
+
+        <!-- Success Message -->
+
+        <section>
+
+            <h2>
+
+                Your enquiry has been successfully submitted.
+
+            </h2>
+
+            <p>
+
+                Our team will now review your requirements and assess the services requested.
+
+            </p>
+
+        </section>
+
+
+        <!-- What Happens Next -->
+
+        <section>
+
+            <h2>
+
+                📌 What Happens Next?
+
+            </h2>
+
+            <ol>
+
+                <li>
+
+                    Our team will review your requirements.
+
+                </li>
+
+                <li>
+
+                    We will assess the services requested.
+
+                </li>
+
+                <li>
+
+                    Internal project documents will be prepared.
+
+                </li>
+
+                <li>
+
+                    We will contact you through your preferred communication channel.
+
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- Final Message -->
+
+        <section>
+
+            <h2>
+
+                📧 Stay Updated
+
+            </h2>
+
+            <p>
+
+                Please keep an eye on your email for further updates.
+
+            </p>
+
+            <p>
+
+                Thank you for trusting RS Tech Solutions.
+
+            </p>
+
+        </section>
+
+
+        <!-- Buttons -->
+
+        <div class="thankyou-buttons">
+
+            <a href="index.html">
+
+                <button>
+
+                    Return To Portfolio
+
+                </button>
+
+            </a>
+
+
+            <a href="business.html">
+
+                <button>
+
+                    Explore More Services
+
+                </button>
+
+            </a>
+            
+            <button onclick="startNewRequest()">
+
+            Start New Project Request
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        const submitted =
+
+        localStorage.getItem(
+
+        "projectSubmitted"
+
+        );
+
+
+        if(!submitted){
+
+        window.location.href=
+
+        "enquiry.html";
+
+        }
+
+        function startNewRequest(){
+
+        localStorage.clear();
+
+        window.location.href=
+
+        "enquiry.html";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

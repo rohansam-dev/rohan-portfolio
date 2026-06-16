@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Client Enquiry Form | RS Tech Solutions</title>
+
+    <link rel="stylesheet" href="../style.css">
+
+    <script src="../scripts/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <img src="../images/rs logo.png"
+            alt="RS Tech Solutions Logo"
+            width="120">
+
+        <h1>Client Enquiry Form</h1>
+
+        <p>
+
+            Let's understand your requirements before we recommend the right package.
+
+        </p>
+
+        <div class="progress-bar">
+
+        <div class="active">
+        1. Enquiry
+        </div>
+
+        <div>
+        2. Packages
+        </div>
+
+        <div>
+        3. Review & Submition
+        </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= MAIN FORM ================= -->
+
+    <div class="container">
+
+        <form id="enquiryForm">
+
+            <!-- ================= LEFT COLUMN ================= -->
+
+            <div class="left-column">
+
+                <h2>Client Information</h2>
+
+                <label for="fullname">
+
+                    Full Name *
+
+                </label>
+
+                <input type="text"
+                    id="fullname"
+                    name="fullname"
+                    required>
+
+
+                <label for="company">
+
+                    Company / Organization
+
+                </label>
+
+                <input type="text"
+                    id="company"
+                    name="company">
+
+
+                <label for="designation">
+
+                    Designation / Position
+
+                </label>
+
+                <input type="text"
+                    id="designation"
+                    name="designation">
+
+
+                <label for="email">
+
+                    Email Address *
+
+                </label>
+
+                <input type="email"
+                    id="email"
+                    name="email"
+                    required>
+
+
+                <label for="confirmemail">
+
+                    Confirm Email Address *
+
+                </label>
+
+                <input type="email"
+                    id="confirmemail"
+                    name="confirmemail"
+                    required>
+
+
+                <label for="phone">
+
+                    Phone Number *
+
+                </label>
+
+                <input type="tel"
+                    id="phone"
+                    name="phone"
+                    required>
+
+
+                <label for="altphone">
+
+                    Alternate Phone Number
+
+                </label>
+
+                <input type="tel"
+                    id="altphone"
+                    name="altphone">
+
+
+                <label for="address">
+
+                    Business Address
+
+                </label>
+
+                <textarea id="address"
+                    name="address"
+                    rows="3"></textarea>
+
+
+                <label for="website">
+
+                    Website (if any)
+
+                </label>
+
+                <input type="url"
+                    id="website"
+                    name="website">
+
+
+                <label for="social">
+
+                    Social Media Links
+
+                </label>
+
+                <textarea id="social"
+                    name="social"
+                    rows="3"></textarea>
+
+            </div>
+
+
+            <!-- ================= RIGHT COLUMN ================= -->
+
+            <div class="right-column">
+
+                <h2>Project Information</h2>
+
+                <label for="project">
+
+                    Project Description *
+
+                </label>
+
+                <textarea id="project"
+                    name="project"
+                    rows="5"
+                    required></textarea>
+
+
+                <label for="urgency">
+
+                    Project Urgency
+
+                </label>
+
+                <select id="urgency"
+                    name="urgency">
+
+                    <option>Within 1 week</option>
+
+                    <option>Within 1 month</option>
+
+                    <option>Flexible</option>
+
+                </select>
+
+
+                <!-- ================= HOW DID YOU HEAR ABOUT US ================= -->
+
+                <h3>How did you hear about us?</h3>
+
+                <div class="hear-about-us">
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Referral
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Instagram
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Website
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Facebook
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox">
+
+                        Email
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox"
+                            id="otherCheck">
+
+                        Other
+
+                    </label>
+
+                    <input type="text"
+                        id="otherText"
+                        name="otherText"
+                        placeholder="Please specify"
+                        style="display:none;">
+
+                </div>
+
+
+                <!-- ================= NOTES ================= -->
+
+                <label for="notes">
+
+                    Additional Notes
+
+                </label>
+
+                <textarea id="notes"
+                    name="notes"
+                    rows="5"></textarea>
+
+
+                <!-- ================= BUTTON ================= -->
+
+                <button type="button"
+                    onclick="goToPackages()">
+
+                    Continue To Package Selection →
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    </body>
+
+</html>
